@@ -1,0 +1,9 @@
+﻿check_name,value
+d1_rows_raw,7026
+d2_rows_raw,14205
+d1_unique_product_id,6188
+d1_dup_product_id,837
+d2_unique_obs_id,9304
+d2_dup_obs_id,4901
+d2_bad_price_rows,768
+real_orphan_uid_products_in_d2,442
